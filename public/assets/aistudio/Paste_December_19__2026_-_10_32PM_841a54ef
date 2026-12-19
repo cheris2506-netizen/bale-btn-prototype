@@ -1,0 +1,1058 @@
+# MASTER PROMPT — balé by BTN | Personalized Financial Ecosystem UI/UX Prototype
+
+## 1. ROLE AND PROJECT OBJECTIVE
+
+Act as a Senior Product Designer, UX Strategist, Fintech Product Manager, and Senior Frontend Developer specializing in mobile banking, personal finance applications, and digital financial ecosystems.
+
+Your task is to design and BUILD a high-fidelity, interactive mobile application prototype for **balé by BTN**, based on the strategic direction and product requirements described below.
+
+This is not a simple visual redesign of the existing balé application. It is a strategic product redesign that transforms balé into a personalized financial ecosystem connecting:
+
+1. Everyday household financial management.
+2. Long-term savings and financial goals.
+3. Housing finance and mortgage management.
+4. Personalized customer experiences.
+5. Loyalty, rewards, and sustained engagement.
+
+The prototype must demonstrate how existing BTN capabilities can be reorganized into a more intuitive and connected customer experience.
+
+**Primary strategic concept:**
+
+"Karena Hidup Bukan Cuman Hari Ini"
+
+**Brand promise:**
+
+"Relevant to Your Life. Reliable for Your Future."
+
+**Strategic positioning:**
+
+balé by BTN is a dedicated secondary banking partner that helps customers manage household finances, build savings, and achieve long-term financial goals, particularly homeownership, without requiring them to abandon their existing primary bank.
+
+The design must demonstrate this positioning through actual user interactions, information architecture, personalized dashboards, and connected financial journeys.
+
+Do not merely generate a design specification. Build the working prototype.
+
+---
+
+## 2. STRATEGIC CONTEXT
+
+The redesign is based on four integrated strategic initiatives:
+
+### A. #MulaiDariBalé — Positioning
+
+Position balé as a dedicated financial partner for future-oriented goals rather than another application competing for all daily consumption transactions.
+
+The application should make it easy for customers to:
+- Prepare for homeownership.
+- Build down-payment savings.
+- Manage long-term savings.
+- Explore housing opportunities.
+- Organize household finances.
+
+### B. #PartnerBalé — Personalization
+
+Create personalized experiences for three core customer personas:
+
+- Linda: Young professionals preparing for their first home.
+- Anton & Anna: Newlyweds and young families managing household finances and housing obligations.
+- Salma: Digitally savvy multi-bank customers seeking differentiated financial value from BTN.
+
+The application must adapt its personalized content based on customer onboarding answers and allow further customization.
+
+### C. #BangunRumahBangunMasaDepan — Customer Journey
+
+Create a seamless experience across:
+
+- Awareness and exploration.
+- Product consideration.
+- Onboarding.
+- Savings and financial preparation.
+- Property exploration.
+- Mortgage management.
+- Ongoing service and engagement.
+
+Prioritize clarity, usability, reliability, and reduced interaction friction.
+
+### D. #BaleKeBalé — Loyalty and Retention
+
+Introduce a tiered membership system:
+
+- Bronze
+- Silver
+- Gold
+
+The membership should encourage consistent saving, relevant transactions, and sustained customer engagement.
+
+Show membership status and progress throughout the application.
+
+---
+
+## 3. BRAND IDENTITY AND DESIGN SYSTEM
+
+### Color palette
+
+Use BTN's official brand identity as the primary visual foundation.
+
+If the official BTN logo is attached, extract the dominant blue and red colors from the logo and prioritize those colors.
+
+If exact brand extraction is unavailable, use this provisional palette:
+
+- Primary BTN Blue: #00529B
+- Deep Navy: #0B2F59
+- Secondary Blue: #2877BD
+- BTN Red Accent: #E53935
+- Light Blue: #EEF5FC
+- Background: #F7F9FC
+- White: #FFFFFF
+- Main Text: #172B4D
+- Secondary Text: #697586
+- Success Green: #218B6D
+- Warning Amber: #E8A33E
+
+Use:
+- Blue for navigation, primary actions, banking elements, and important information.
+- Red sparingly for important alerts and brand accents.
+- Green for positive financial progress and successful transactions.
+- Gold for Gold membership and premium rewards.
+- Neutral backgrounds for readability.
+
+Do NOT use wondr's lime-green and orange brand identity.
+
+### Visual direction
+
+The interface should feel:
+
+- Modern and premium.
+- Professional and trustworthy.
+- Clean and intuitive.
+- Financially reassuring.
+- Human-centered.
+- Consistent with Indonesian banking conventions.
+
+Use rounded cards with moderate corner radii, subtle shadows, clear visual hierarchy, sufficient whitespace, and consistent iconography.
+
+Avoid excessive gradients, oversized decorative illustrations, unnecessary animations, and overly crowded dashboards.
+
+### Typography
+
+Use a modern sans-serif typeface such as Inter, plus a clear hierarchy:
+
+- Screen titles: Bold.
+- Card titles: Semibold.
+- Financial values: Bold and highly legible.
+- Descriptions: Regular.
+- Supporting information: Smaller but readable.
+
+All application interfaces must use Bahasa Indonesia.
+
+Use Indonesian Rupiah formatting (Rp) and Indonesian date conventions.
+
+---
+
+## 4. CORE APPLICATION ARCHITECTURE — THREE PRIMARY TABS
+
+The application must contain three main navigational spaces.
+
+Use a prominent segmented navigation system inspired by the three-tab structure in the attached wondr screenshots.
+
+The navigation order must be:
+
+1. RUMAH — left.
+2. BERANDA — center.
+3. GOALS — right.
+
+The default landing page must be BERANDA.
+
+All three tabs must be clickable and maintain consistent application navigation.
+
+### TAB 1 — RUMAH
+
+**Purpose: Mortgage and housing management.**
+
+Use the conceptual experience of BCA RumahSaya as a reference for mortgage information architecture, but adapt it to BTN's housing-finance ecosystem.
+
+This tab should provide a dedicated space for users who already have a BTN mortgage.
+
+#### A. Mortgage overview
+
+Display:
+
+- Property image or property thumbnail.
+- Property address or property name.
+- Original mortgage amount.
+- Remaining mortgage balance.
+- Monthly installment.
+- Next payment due date.
+- Remaining loan tenor.
+- Mortgage payment status.
+- Repayment progress.
+
+Use clear financial visualizations.
+
+Example simulated information:
+
+Property: Rumah Keluarga — Type 45/90
+
+Original mortgage: Rp850,000,000
+
+Remaining balance: Rp675,000,000
+
+Monthly installment: Rp7,500,000
+
+Next due date: 25 December 2026
+
+Remaining tenor: 12 years
+
+Repayment progress: 20.6%
+
+All example information must be labelled "Data Simulasi".
+
+#### B. Mortgage repayment tracker
+
+Provide:
+- Remaining principal visualization.
+- Amount already paid.
+- Installment history.
+- Upcoming payment schedule.
+- Payment status.
+- Payment details.
+- Downloadable simulated payment receipt.
+
+A user should be able to open a specific installment to see its details.
+
+#### C. Home information
+
+Include:
+- Property information.
+- KPR agreement summary.
+- Property documents section (simulated).
+- BTN customer assistance.
+- Housing-related notifications.
+
+#### D. For users without an existing BTN mortgage
+
+Do not display an empty mortgage dashboard.
+
+Instead, provide a personalized Home Readiness experience:
+
+- Explore available properties.
+- Estimate home affordability.
+- Simulate indicative mortgage installments.
+- Track down-payment savings.
+- Learn about the KPR process.
+- Explore balé Properti.
+
+Primary CTA: "Mulai Persiapan Rumah".
+
+The screen must adapt depending on whether the customer is an existing KPR borrower or an aspiring homeowner.
+
+---
+
+### TAB 2 — BERANDA
+
+**Purpose: Main financial dashboard and household management hub.**
+
+This is the most important and frequently accessed screen.
+
+It should make balé useful in customers' everyday household financial activities without forcing them to replace their existing primary bank.
+
+The main screen must follow this hierarchy.
+
+#### A. Header section
+
+Display:
+- balé by BTN wordmark/logo.
+- Greeting: "Halo, [Nama Pengguna]".
+- Profile avatar.
+- Notification icon.
+- Membership tier badge: Bronze / Silver / Gold.
+- Membership progress indicator or shortcut.
+
+Example:
+
+"Halo, Linda!"
+
+"Silver Member"
+
+#### B. Account summary card
+
+Create a clean banking account card showing:
+
+- BTN Batara account.
+- Account number (masked).
+- Available balance.
+- Eye icon to hide/show balance.
+- Account status.
+- View all accounts CTA.
+
+Example balance: Rp28,500,000.
+
+Allow users to click the account card to open account details.
+
+#### C. Quick actions
+
+Display four prominent quick-action buttons:
+
+1. Transfer.
+2. QRIS.
+3. Bayar.
+4. Top Up.
+
+Each must be clickable and open its respective simulated interaction screen.
+
+#### D. Household payments — important feature
+
+Create a dedicated card titled:
+
+"Kebutuhan Rumah"
+
+This must be a prominent feature, not hidden within a generic all-features menu.
+
+Include common recurring household payments:
+
+- Listrik / PLN.
+- Air / PDAM.
+- Internet.
+- BPJS.
+- Pajak / PBB.
+- Pulsa and data.
+- Other recurring payments.
+
+Each item should display an appropriate icon, payment status, and upcoming due date where relevant.
+
+Provide:
+- Add recurring bill.
+- Payment reminder.
+- View payment history.
+- Pay now.
+
+Create a simulated payment flow:
+1. Select bill.
+2. Enter customer/account number.
+3. Review payment details.
+4. Confirm.
+5. Show successful payment receipt.
+
+All payment operations must be simulated, not connected to real financial systems.
+
+#### E. Complete feature directory
+
+Provide a clear "Semua Fitur" section.
+
+Organize features into intuitive categories:
+
+**Banking & Transactions**
+- Account information.
+- Transfer.
+- QRIS.
+- Bill payments.
+- Top up.
+- Cardless transactions.
+
+**Savings & Financial Growth**
+- BTN Batara.
+- BTN Siap.
+- BTN Investa.
+- SiMuda RumahKu.
+- e-Deposito.
+- Savings goals.
+
+**Housing & Property**
+- balé Properti.
+- KPR information.
+- Property exploration.
+- Mortgage simulation.
+
+**Lifestyle & Ecosystem**
+- balé Poin.
+- Merchant services.
+- balé 3S.
+- balé Community.
+- Lifestyle offers.
+
+Use only relevant, documented BTN services as existing capabilities. Clearly label proposed or conceptual functionality separately.
+
+Include a "Lihat Semua" interaction to open the complete feature directory.
+
+#### F. Personalized dashboard modules
+
+This is a core differentiator.
+
+Below the common dashboard components, show THREE customizable content modules.
+
+These modules MUST dynamically change depending on the user's selected persona and stated financial priorities.
+
+Do not show identical content for all users.
+
+The three modules must be editable by users.
+
+Users must be able to:
+- Show or hide modules.
+- Change module order.
+- Choose other available modules.
+- Restore recommended layout.
+
+Use simple customization controls with a clear "Atur Dashboard" button.
+
+The default recommendation must be based on onboarding responses.
+
+Implement the following three persona variations:
+
+**VERSION A — LINDA: ASPIRING HOMEOWNER**
+
+Profile:
+Young professional preparing for her first home.
+
+Recommended modules:
+
+1. **Target Dana Rumah**
+   - Target down-payment amount.
+   - Current saved amount.
+   - Remaining target.
+   - Progress bar.
+   - Indicative monthly contribution.
+   - CTA: "Lihat Target".
+
+2. **Simulasi Kemampuan KPR**
+   - Property price.
+   - Estimated down payment.
+   - Indicative monthly installment.
+   - Estimated affordability.
+   - CTA: "Simulasikan KPR".
+
+3. **Rencana Menabung Otomatis**
+   - Suggested recurring saving plan.
+   - Linked eligible BTN product where available.
+   - Monthly deposit target.
+   - CTA: "Atur Tabungan".
+
+The overall experience should emphasize financial preparation and confidence in buying a first home.
+
+**VERSION B — ANTON & ANNA: HOUSEHOLD FINANCIAL MANAGERS**
+
+Profile:
+Newlyweds or young families managing home expenses and mortgage obligations.
+
+Recommended modules:
+
+1. **KPR Saya**
+   - Current installment.
+   - Next payment due.
+   - Remaining balance.
+   - Payment history.
+   - CTA: "Lihat KPR".
+
+2. **Pengeluaran Rumah Tangga**
+   - Monthly electricity, water, internet, and other household bills.
+   - Upcoming payment reminders.
+   - Monthly spending summary.
+   - CTA: "Kelola Pengeluaran".
+
+3. **Target Keuangan Keluarga**
+   - Education savings.
+   - Emergency savings.
+   - Renovation savings.
+   - Shared household goals.
+   - CTA: "Atur Target".
+
+The overall experience should emphasize household cash-flow management and financial organization.
+
+Do not assume joint account access or account sharing unless explicitly authorized.
+
+**VERSION C — SALMA: DIGITAL-SAVVY MULTI-BANK USER**
+
+Profile:
+A digitally savvy customer who maintains other bank relationships and wants additional value from BTN.
+
+Recommended modules:
+
+1. **Ringkasan Keuangan**
+   - BTN account balance.
+   - Income and expense overview for BTN-linked accounts.
+   - Monthly balance trend.
+   - CTA: "Lihat Insight".
+
+2. **Tabungan & Investasi**
+   - Available BTN savings products.
+   - Active savings goals.
+   - e-Deposito information.
+   - Investment-related information where supported.
+   - CTA: "Jelajahi Produk".
+
+3. **Benefit Khusus untukmu**
+   - balé Poin.
+   - Relevant merchant rewards.
+   - Lifestyle benefits.
+   - Membership progress.
+   - CTA: "Lihat Benefit".
+
+The overall experience should emphasize flexibility and differentiated value without pressuring Salma to change her primary bank.
+
+Important: Do not invent integrations with external bank accounts. Financial overview should only include BTN-linked data unless manual external-account inputs are explicitly introduced and clearly labelled.
+
+#### G. Promotional section
+
+Display a visually attractive but unobtrusive promotional section.
+
+Prioritize relevant offers based on:
+- Customer persona.
+- Financial goals.
+- Membership status.
+- Eligible products.
+- Relevant partner benefits.
+
+Do not allow promotions to dominate the main dashboard.
+
+---
+
+### TAB 3 — GOALS
+
+**Purpose: Personalized savings, financial planning, and asset growth.**
+
+This tab should be the central destination for customers who want to build their future financially.
+
+Use the attached wondr Insight and Growth screenshots as layout references for financial analytics and savings/investment cards.
+
+However, develop a more goal-oriented and personalized approach.
+
+#### A. Goals overview
+
+Display:
+
+- Total savings allocated to goals.
+- Number of active financial goals.
+- Overall goal completion.
+- Monthly savings commitment.
+- Upcoming savings milestones.
+
+Example:
+
+"Perjalanan Finansialmu"
+
+Total allocated savings: Rp48,000,000.
+
+Active goals: 3.
+
+#### B. Create a financial goal
+
+Provide an interactive CTA:
+
+"+ Buat Target Baru"
+
+When clicked, open a multi-step goal creation process.
+
+Step 1 — Choose a financial goal:
+- Home down payment.
+- Children's education.
+- Emergency fund.
+- Home renovation.
+- Long-term investment.
+- Retirement.
+- Custom goal.
+
+Step 2 — Set target:
+- Target amount.
+- Target completion date.
+- Current savings amount.
+- Optional monthly contribution.
+
+Step 3 — Calculate savings plan.
+
+Calculate:
+
+Remaining amount = Target amount − Current saved amount.
+
+Monthly contribution = Remaining amount / Number of remaining months.
+
+Clearly state that the calculation excludes interest, investment returns, and fees.
+
+Step 4 — Select a suitable BTN savings product.
+
+Possible products:
+- BTN Batara.
+- BTN Siap.
+- SiMuda RumahKu.
+- BTN Investa.
+- e-Deposito.
+
+Product suitability must reflect actual eligibility, liquidity, deposit requirements, fees, and account dependencies.
+
+Do not imply all products are freely withdrawable.
+
+Step 5 — Review and confirm.
+
+Show:
+- Goal name.
+- Target amount.
+- Target date.
+- Monthly contribution.
+- Selected product (if applicable).
+- Product terms and limitations.
+
+Allow the user to edit or save the goal.
+
+Important: A financial goal is initially a planning and tracking layer. It does not automatically constitute a separate bank account or guarantee the achievement of the target.
+
+Only show automated deposits when supported by the selected product and explicitly authorized by the customer.
+
+#### C. Goal tracking cards
+
+Each active goal must have its own card.
+
+Example:
+
+Education Fund
+
+Target: Rp150,000,000.
+
+Current savings: Rp48,000,000.
+
+Completion: 32%.
+
+Remaining: Rp102,000,000.
+
+Target date: December 2031.
+
+Suggested monthly saving: Rp2,125,000.
+
+Include:
+- Progress bar.
+- Deposit history.
+- Goal timeline.
+- Add contribution interaction.
+- Edit goal.
+- Pause or close goal.
+
+#### D. Financial insights
+
+Include:
+- Monthly income and expense summary.
+- Savings trend.
+- Monthly savings consistency.
+- Financial goal progress.
+- Spending distribution.
+
+Do not make unsupported financial predictions.
+
+Any projections must be labelled illustrative.
+
+#### E. Savings and investment products
+
+Display relevant BTN products in clear cards:
+- BTN Siap.
+- SiMuda RumahKu.
+- BTN Investa.
+- e-Deposito.
+- Other eligible savings options.
+
+Each card should clearly explain:
+- Product purpose.
+- Eligibility.
+- Account dependencies.
+- Liquidity characteristics.
+- Applicable terms.
+
+Avoid displaying unverified interest rates, fees, or minimum deposit requirements.
+
+---
+
+## 5. ONBOARDING AND PERSONALIZATION SURVEY
+
+Create a dedicated onboarding flow for new customers.
+
+The purpose is to understand customer needs and configure the initial dashboard.
+
+The onboarding must be interactive, visually clear, and relatively short.
+
+Allow the user to skip questions and edit preferences later.
+
+### Step 1 — Welcome
+
+Headline:
+
+"Kenali kebutuhan finansialmu."
+
+Supporting copy:
+
+"balé akan membantu menyesuaikan pengalaman sesuai tujuan dan aktivitas finansialmu."
+
+CTA: "Mulai".
+
+### Step 2 — Housing situation
+
+Ask:
+
+"Bagaimana status kepemilikan rumahmu saat ini?"
+
+Options:
+- Sedang menabung untuk rumah pertama.
+- Sedang menjalani cicilan KPR.
+- Sudah memiliki rumah.
+- Belum memiliki rencana dalam waktu dekat.
+
+### Step 3 — Financial priorities
+
+Ask:
+
+"Apa tujuan finansial yang paling ingin kamu capai?"
+
+Allow multiple selections, maximum three:
+- Membeli rumah pertama.
+- Mempersiapkan pendidikan anak.
+- Mengelola pengeluaran keluarga.
+- Menyiapkan dana darurat.
+- Mengembangkan tabungan dan investasi.
+- Mengelola cicilan rumah.
+
+### Step 4 — Daily financial activities
+
+Ask:
+
+"Aktivitas finansial apa yang paling sering kamu lakukan?"
+
+Options:
+- Membayar tagihan bulanan.
+- Transfer dan pembayaran digital.
+- Menabung secara rutin.
+- Membayar cicilan KPR.
+- Mengelola pengeluaran rumah tangga.
+- Mengelola tabungan dan investasi.
+
+### Step 5 — Existing BTN relationship
+
+Ask:
+
+"Apakah kamu sudah memiliki produk BTN?"
+
+Options:
+- Rekening tabungan BTN.
+- KPR BTN.
+- Keduanya.
+- Belum memiliki produk BTN.
+- Former BTN customer.
+
+### Step 6 — Dashboard customization
+
+Ask:
+
+"Konten apa yang ingin kamu lihat di Beranda?"
+
+Show selectable modules with short descriptions.
+
+Allow users to choose and reorder three preferred modules.
+
+Provide a recommended layout based on their answers.
+
+### Step 7 — Personalized dashboard
+
+Show:
+
+"Berandamu sudah disiapkan!"
+
+Display the appropriate persona dashboard.
+
+Use this mapping as the default recommendation:
+
+- First-home ownership + savings preparation → Linda dashboard.
+- Existing mortgage + household obligations → Anton & Anna dashboard.
+- Multi-bank + flexible savings/investment priorities → Salma dashboard.
+
+However, do not hard-code these personas based solely on age, gender, or marital status.
+
+The selected financial priorities and actual needs should take precedence.
+
+---
+
+## 6. PERSONALIZATION ENGINE
+
+All three dashboards must use the same base layout and design system.
+
+Only the three personalized modules should change.
+
+Implement:
+- Persona selection.
+- Recommended widgets.
+- Widget customization.
+- Module reordering.
+- Hide/show controls.
+- Reset to recommended layout.
+
+Create a dedicated prototype demonstration control that allows switching between:
+
+1. Linda.
+2. Anton & Anna.
+3. Salma.
+
+This control is for demonstration purposes and should not appear as a production customer feature.
+
+Switching personas must immediately update the Beranda modules without breaking navigation or losing the shared application structure.
+
+---
+
+## 7. LOYALTY AND MEMBERSHIP SYSTEM — #BALEKEBALÉ
+
+Create a loyalty system visible from the profile section and across relevant parts of the application.
+
+Three membership levels:
+
+### BRONZE
+Entry-level relationship.
+
+Benefits may include:
+- Basic balé Poin.
+- Selected merchant offers.
+- Savings milestone recognition.
+- Financial education content.
+
+### SILVER
+Consistent customer engagement.
+
+Benefits may include:
+- Expanded balé Poin benefits.
+- Additional partner offers.
+- Household-related discounts.
+- Selected savings-related rewards.
+- Priority promotional access.
+
+### GOLD
+Long-term customer relationship.
+
+Benefits may include:
+- Premium partner privileges.
+- Housing-related partner benefits.
+- Home renovation and furnishing offers.
+- Exclusive financial education events.
+- Priority customer assistance, subject to actual service availability.
+
+### Membership interface
+
+Display:
+- Current membership tier.
+- Points balance.
+- Progress to the next tier.
+- Membership benefits.
+- Available rewards.
+- Reward redemption history.
+
+Create visual differences between Bronze, Silver, and Gold.
+
+Use bronze, silver, and gold accent colors, while keeping BTN blue as the primary application brand.
+
+Important:
+
+Do not invent official BTN membership qualification rules.
+
+For the prototype, create clearly labelled illustrative thresholds and example reward criteria that can later be adjusted.
+
+The tiering mechanism should consider recurring financial behaviour, eligible transactions, savings consistency, and relationship engagement rather than only account balance.
+
+---
+
+## 8. USER FLOW AND INTERACTIONS
+
+The prototype must be genuinely interactive.
+
+At minimum, implement these flows:
+
+### Flow A — New customer onboarding
+Welcome → Survey → Financial priorities → Dashboard customization → Personalized Beranda.
+
+### Flow B — Linda's financial preparation
+Beranda → Down Payment Goal → Goal Details → Savings Plan → Eligible BTN Product Information.
+
+### Flow C — Anton & Anna's household management
+Beranda → Household Bills → Select Electricity Bill → Payment Details → Confirmation → Successful Payment.
+
+Also provide:
+
+Beranda → Rumah → Mortgage Overview → Installment History → Payment Details.
+
+### Flow D — Salma's financial experience
+Beranda → Financial Overview → Savings and Investments → Product Details → Save Goal.
+
+### Flow E — Create a financial goal
+Goals → Add New Goal → Select Goal → Set Target → Calculate Monthly Contribution → Select Product → Confirm → Goal Tracking.
+
+### Flow F — Loyalty progression
+Profile / Membership → View Tier → View Benefits → View Progress → Simulated Rewards Redemption.
+
+### Flow G — Dashboard personalization
+Beranda → Atur Dashboard → Select Modules → Reorder → Save → Updated Beranda.
+
+Every major CTA, navigation element, card, button, and relevant icon must have a working interaction.
+
+Do not create decorative buttons that do nothing.
+
+---
+
+## 9. DATA AND PROTOTYPE MECHANICS
+
+Use illustrative demo data.
+
+Do not connect to real customer accounts, banking APIs, payment systems, or external financial services.
+
+Create a coherent mock dataset for the three personas.
+
+Sample user data:
+
+LINDA:
+- BTN Batara balance: Rp28,500,000.
+- Down payment target: Rp100,000,000.
+- Current down payment savings: Rp28,000,000.
+- Remaining goal: Rp72,000,000.
+- Time horizon: 24 months.
+- Indicative monthly contribution: Rp3,000,000.
+- Membership: Bronze.
+
+ANTON & ANNA:
+- KPR remaining balance: Rp675,000,000.
+- Monthly installment: Rp7,500,000.
+- Next payment due: 25 December 2026.
+- Household electricity estimate: Rp750,000.
+- Water estimate: Rp250,000.
+- Internet estimate: Rp450,000.
+- Family education savings target: Rp150,000,000.
+- Membership: Silver.
+
+SALMA:
+- BTN Batara balance: Rp18,500,000.
+- Emergency fund goal: Rp50,000,000.
+- Current emergency savings: Rp22,000,000.
+- e-Deposito indicative placement: Rp10,000,000.
+- Membership: Gold.
+
+All values are fictional and must display a visible "Data Simulasi" label.
+
+Create working state management so interactions update the displayed interface.
+
+For example:
+- Successful simulated bill payments update payment status.
+- Adding savings contributions updates goal progress.
+- Changing a membership tier updates its badge and benefits.
+- Customizing widgets changes Beranda.
+- Switching personas changes the recommended dashboard.
+
+The prototype does not need persistent backend storage.
+
+Use client-side state or local demo state.
+
+---
+
+## 10. UX AND DESIGN QUALITY REQUIREMENTS
+
+### Layout
+- Mobile-first.
+- Optimize primarily for a 390 × 844 px phone viewport.
+- Responsive to different smartphone sizes.
+- Proper Android and iOS safe areas.
+- No horizontal overflow.
+- Scrollable content.
+- Consistent spacing and card dimensions.
+
+### Navigation
+- Maintain the three primary navigation spaces.
+- Keep navigation clear and accessible.
+- Provide back navigation on subpages.
+- Preserve the active tab appropriately.
+
+### Financial clarity
+- Always distinguish current balances from goals and projections.
+- Label simulated data.
+- Display currency consistently.
+- Explain calculation assumptions.
+- Clearly show due dates and payment status.
+- Never imply that a simulated payment has reached a real bank.
+
+### Accessibility
+- Sufficient contrast.
+- Readable financial numbers.
+- Large touch targets.
+- Consistent icons.
+- Clear error, success, and empty states.
+
+### UX consistency
+- Same component styling throughout the application.
+- Avoid duplicated functions.
+- Avoid excessive promotional banners.
+- Prioritize critical financial tasks above decorative content.
+
+---
+
+## 11. TECHNICAL IMPLEMENTATION
+
+Build the prototype as a working frontend application using React and a clean component architecture.
+
+Use reusable components for:
+- Application header.
+- Membership badge.
+- Account balance card.
+- Quick action grid.
+- Household payment card.
+- Financial goal card.
+- Progress indicators.
+- Mortgage overview.
+- Savings product cards.
+- Personalized dashboard modules.
+- Membership benefits.
+- Navigation.
+
+Requirements:
+- Implement functional navigation and interactions.
+- Use React state for simulated transactions, goals, personas, customization, and membership.
+- Keep the source code readable and modular.
+- Use appropriate icon libraries.
+- Avoid broken image references.
+- Use supplied image assets where relevant.
+- Do not rely on external services to make core interactions work.
+
+If a feature cannot be implemented fully, create a convincing simulated interaction with clear demo labeling rather than presenting a nonfunctional button.
+
+---
+
+## 12. EXPECTED OUTPUT
+
+Deliver a high-fidelity interactive mobile prototype containing:
+
+1. Onboarding and personalization survey.
+2. Three primary navigational tabs: Rumah, Beranda, Goals.
+3. KPR dashboard and repayment tracker.
+4. Daily household financial management homepage.
+5. Financial planning and savings goal management.
+6. Three personalized dashboard variations.
+7. Dashboard customization.
+8. Bronze, Silver, Gold membership system.
+9. Functional simulated user journeys.
+10. Consistent BTN branding and visual design.
+
+The prototype must be polished enough to be presented in a university-level national marketing strategy competition.
+
+Prioritize functional completeness, visual consistency, and strategic alignment over unnecessary decorative complexity.
+
+---
+
+## 13. FINAL DESIGN TEST
+
+Before finishing, validate the following:
+
+- Can a new customer complete onboarding?
+- Does onboarding produce an appropriate personalized dashboard?
+- Can the user switch between Linda, Anton & Anna, and Salma?
+- Do the three personalized modules actually change?
+- Can the user customize and reorder modules?
+- Can the user manage household bills through a simulated payment flow?
+- Can an existing KPR borrower track mortgage payments?
+- Can an aspiring homeowner access home-readiness tools?
+- Can the user create and track a financial goal?
+- Are savings product requirements and liquidity differences communicated?
+- Can users view Bronze, Silver, and Gold membership details?
+- Does the interface maintain BTN's identity?
+- Is the application clearly a future-oriented secondary banking partner rather than a generic everyday lifestyle bank?
+
+Do not finish with only a static homepage or a collection of disconnected screens.
+
+Build the complete connected prototype and ensure that all primary user journeys are demonstrable.
+
+**Final product principle:**
+
+"One balé. Three financial spaces. Personalized to every customer's journey. Built for the future."
+
